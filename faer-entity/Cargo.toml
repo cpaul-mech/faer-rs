@@ -5,11 +5,11 @@ edition = "2021"
 authors = ["sarah <>"]
 description = "Basic linear algebra routines"
 readme = "../README.md"
-repository = "https://github.com/sarah-ek/faer-rs/"
+repository = "https://github.com/cpaul-mech/faer-rs/"
 license = "MIT"
 keywords = ["math", "matrix", "linear-algebra"]
 
-rust-version = "1.81.0"
+rust-version = "1.80.0"
 
 [dependencies]
 coe-rs = "0.1"
